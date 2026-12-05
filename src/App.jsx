@@ -80,7 +80,7 @@ const products = [
     alt: "Mini Body Massage Gun SL-720",
     price: 680,
     regularPrice: 800,
-    inStock: false,
+    inStock: true,
   },
 ];
 
