@@ -149,27 +149,4 @@ function ProductCard({ product, onOrder }) {
   );
 }
 
-export default function App() {
-  return (
-    <div id="top" className="min-h-screen flex flex-col bg-gray-50">
-      {/* হেডার */}
-      <Header />
 
-      {/* প্রোডাক্ট গ্রিড */}
-      <main className="flex-1 max-w-5xl w-full mx-auto p-4">
-        <div className="grid grid-cols-2 sm:grid-cols-3 md:grid-cols-4 gap-4">
-          {products.map((item) => (
-            <ProductCard
-              key={item.id}
-              product={item}
-              onOrder={orderOnWhatsApp}
-            />
-          ))}
-        </div>
-      </main>
-
-      {/* ফুটার */}
-      <Footer />
-    </div>
-  );
-}
