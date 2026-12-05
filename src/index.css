@@ -1,1 +1,20 @@
 @import "tailwindcss";
+@keyframes darazScrollLeft {
+  0% {
+    transform: translateX(0%);
+  }
+  100% {
+    transform: translateX(-50%);
+  }
+}
+
+.animate-daraz-scroll {
+  display: flex;
+  width: max-content;
+  animation: darazScrollLeft 18s linear infinite;
+}
+
+/* মাউস নিলে যেন একটু থেমে ভালোভাবে দেখা যায় */
+.animate-daraz-scroll:hover {
+  animation-play-state: paused;
+}
