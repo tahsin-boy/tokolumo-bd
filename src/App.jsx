@@ -144,6 +144,77 @@ function ProductCard({ product, onOrder }) {
             <i className="fa-brands fa-whatsapp"></i> WhatsApp order
           </button>
         </div>
+
+
+
+
+
+
+
+
+
+
+
+<div>
+  <div className="relative w-full">
+    <span className="absolute top-1.5 left-1.5 bg-emerald-600 text-white text-[9px] font-semibold px-2 py-[2px] rounded uppercase tracking-wide z-10">
+      In Stock
+    </span>
+    <img
+      src="https://cdn.businesskoro.com/products/25b71c46-3a12-4a28-8da0-40e4fa998efd.png"
+      alt="light"
+      className="w-full aspect-square object-cover block"
+    />
+  </div>
+
+  <div className="p-2">
+    <h3 className="font-extrabold text-[11px] text-gray-800 line-clamp-2">
+      2-in-1 USB Starry Sky Galaxy Projector Night Light
+    </h3>
+  </div>
+
+  <div className="p-2 pt-0">
+    <div className="flex items-center gap-2 mt-1">
+      <span className="text-xs font-bold text-rose-700">
+        <i className="fa-solid fa-bangladeshi-taka-sign"></i>1250
+      </span>
+      <span className="text-[10px] line-through text-gray-400">
+        <i className="fa-solid fa-bangladeshi-taka-sign"></i>1400
+      </span>
+    </div>
+
+    <div className="mt-2">
+      <button
+        type="button"
+        className="w-full text-xs font-semibold py-1.5 rounded transition cursor-pointer bg-[#0f172a] hover:bg-slate-800 text-white"
+      >
+        <i className="fa-brands fa-whatsapp"></i> WhatsApp order
+      </button>
+    </div>
+  </div>
+</div>
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+        
       </div>
     </div>
   );
