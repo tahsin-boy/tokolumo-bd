@@ -12,7 +12,7 @@ const products = [
       "https://cdn.businesskoro.com/products/25b71c46-3a12-4a28-8da0-40e4fa998efd.png",
     alt: "light",
     price: 1250,
-    regularPrice: 1600,
+    regularPrice: 1400,
     inStock: true,
   },
   {
