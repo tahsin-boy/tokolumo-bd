@@ -49,7 +49,7 @@ export default function Footer() {
               <i className="fa-solid fa-store"></i>
             </span>
             <span className="font-extrabold text-base tracking-wide">
-              Toko Lumo BD
+              Toko Lumo 
             </span>
           </a>
 
