@@ -34,7 +34,8 @@ export default function Header() {
               <i className="fa-solid fa-store"></i>
             </span>
             <span className="font-extrabold text-sm sm:text-base tracking-wide">
-              Toko Lumo BD
+            tashin
+              
             </span>
           </a>
 
