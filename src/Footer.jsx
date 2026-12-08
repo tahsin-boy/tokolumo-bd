@@ -70,7 +70,7 @@ export default function Footer() {
               <span className="w-8 h-8 rounded-full bg-slate-800 group-hover:bg-blue-600 text-white flex items-center justify-center transition-colors">
                 <i className="fa-brands fa-facebook-f text-xs"></i>
               </span>
-              <span>Toko Lumo BD</span>
+              <span>Toko Lumo</span>
             </a>
 
             {/* ২. YouTube (ক্লিক করলে অ্যালার্ট দেখাবে) */}
@@ -95,7 +95,7 @@ export default function Footer() {
               <span className="w-8 h-8 rounded-full bg-slate-800 group-hover:bg-emerald-600 text-white flex items-center justify-center transition-colors">
                 <i className="fa-brands fa-whatsapp text-sm"></i>
               </span>
-              <span>Toko Lumo BD</span>
+              <span>Toko Lumo </span>
             </a>
 
             {/* ৪. কল / কল করুন + নম্বর */}
